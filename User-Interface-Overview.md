@@ -1,3 +1,1 @@
-Lorem ipsum
-
-![ui](https://ibb.co/8641wYh)
+![ui](https://i.ibb.co/SR7FgfL/App-overview.jpg)
